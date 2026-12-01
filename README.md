@@ -1,16 +1,24 @@
-## Hi there 👋
+### Bonjour, je suis Mehdi AKALAY 👋
 
-<!--
-**mehhh10/mehhh10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Opérations transport & automatisation des données** – Tanger, Maroc
 
-Here are some ideas to get you started:
+Je conçois des outils qui transforment les données opérationnelles du transport international (corridor **Maroc ↔ Espagne**) en informations utiles au quotidien : disponibilités de flotte, suivi douane, alertes et tableaux de bord.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🚚 Projet phare
+**[FRIALDIS MAROC – Suivi de flotte en temps réel](https://github.com/mehhh10/frialdis)**
+Application mobile installable (Android / iPhone), bilingue FR / ES, qui suit en temps réel 70+ tracteurs et 110+ semi-remorques : disponibilités, balances frigos / tôlées, douane, planning 7 jours et alertes.
+
+#### 🧰 Compétences
+- **Transport & logistique** : exploitation Maroc ↔ Espagne, douane (DUM, mainlevée), KPI clients
+- **Données & automatisation** : Google Sheets avancé, Apps Script, API, tableaux de bord
+- **Développement** : HTML / CSS / JavaScript, applications web progressives, React, Supabase
+- **IA** : agents IA appliqués aux opérations
+
+#### 🎓 Formation
+- Licence en informatique (Maroc)
+- Master en management des risques industriels (France)
+
+#### 🌍 Langues
+Français · Espagnol · Anglais · Arabe
+
+📫 Contact : https://www.linkedin.com/in/mehdi-akalay/
